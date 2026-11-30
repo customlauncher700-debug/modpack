@@ -7,21 +7,20 @@
     "displayName": "러노우 모드팩",
     "iconUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/icon.jpg",
     "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/modpack.zip",
-    "checksumSha256": "5405a6eb7d40b0fa368eb8f73e971448bebd973bb5710d9d6662465c78ed4c6b",
+    "checksumSha256": "978ad0c0e3d06b589316a7cda5fa469aa799e4c99973f0808204eeddc9bf8812",
     "minecraftVersion": "1.20.1",
     "loader": "forge",
     "loaderVersion": "47.4.28",
     "recommendedRamMb": 6000,
-    "displayVersion": "26-17",
+    "displayVersion": "26-18",
     "patch": {
-      "base": "26-16",
+      "base": "26-17",
       "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/patch.zip",
-      "checksumSha256": "e3fe71b7b1f1eb91119a2db6217bf8826aa489dfba6b1e5e572895e31cc6ef8d",
+      "checksumSha256": "45c9f7153cb516cf83dfa819def7e1d5c075a6d3531f0396550139932c224f75",
       "deleted": [
-        "mods/BAZtankfx-forge-1.20.1-1.0.0.jar",
-        "mods/EnhancedVisuals_FORGE_v1.8.33_mc1.20.1.jar"
+        "mods/BAZwareffects-forge-1.20.1-1.3.2.jar"
       ],
-      "sizeBytes": 928568
+      "sizeBytes": 305954
     },
     "packId": "pack:cbbb86a5-06bf-44f4-acd5-71e543f61d90"
   },
