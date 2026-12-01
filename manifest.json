@@ -7,20 +7,20 @@
     "displayName": "러노우 모드팩",
     "iconUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/icon.jpg",
     "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/modpack.zip",
-    "checksumSha256": "ce939ce683277e8d7de21e6c1b730ca5ae6adb29f9a7a82c083ba56b6f338cc5",
+    "checksumSha256": "44cd0c9b2ebde20f346e7de226bc82ddf26221a64cb7c598e02739c8836ee66d",
     "minecraftVersion": "1.20.1",
     "loader": "forge",
     "loaderVersion": "47.4.28",
     "recommendedRamMb": 6000,
-    "displayVersion": "26-22",
+    "displayVersion": "26-23",
     "patch": {
-      "base": "26-21",
+      "base": "26-22",
       "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/patch.zip",
-      "checksumSha256": "1b904f83549b9a32f08ec4aaf5509413e53a7bd498dd671a73555bea6daacd7e",
+      "checksumSha256": "860879e3ffb9ccc0f2fa3c856492c5f4fc88c9e6fb74273320548037a7a469e7",
       "deleted": [
-        "mods/BAZlobbycustom-fixed-1.jar"
+        "mods/BAZlobbycustom-fixed-2.jar"
       ],
-      "sizeBytes": 1114331
+      "sizeBytes": 1115159
     },
     "packId": "pack:cbbb86a5-06bf-44f4-acd5-71e543f61d90"
   },
