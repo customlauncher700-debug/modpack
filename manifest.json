@@ -7,20 +7,33 @@
     "displayName": "러노우 모드팩",
     "iconUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/icon.jpg",
     "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/modpack.zip",
-    "checksumSha256": "44cd0c9b2ebde20f346e7de226bc82ddf26221a64cb7c598e02739c8836ee66d",
+    "checksumSha256": "c412dd552c56cd768be60b21eac636b551d5c5877be712783e96e8e94659a760",
     "minecraftVersion": "1.20.1",
     "loader": "forge",
     "loaderVersion": "47.4.28",
     "recommendedRamMb": 6000,
-    "displayVersion": "26-23",
+    "displayVersion": "26-24",
     "patch": {
-      "base": "26-22",
+      "base": "26-23",
       "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/patch.zip",
-      "checksumSha256": "860879e3ffb9ccc0f2fa3c856492c5f4fc88c9e6fb74273320548037a7a469e7",
+      "checksumSha256": "aa698c3e7343b2eeea983cd9aef36b9d19198bb79ebafdab0c7f674c94c7f4ef",
       "deleted": [
-        "mods/BAZlobbycustom-fixed-2.jar"
+        "mods/BAZsteves_army-0.6.1-custom.jar",
+        "mods/BAZtankfx-forge-1.20.1-1.1.0.jar",
+        "mods/BAZwareffects-forge-1.20.1-1.3.4.jar",
+        "mods/CreativeCore_FORGE_v2.12.39_mc1.20.1.jar",
+        "mods/Senkos Illuminated Gunfire-1.20.1-0.2.7.jar",
+        "mods/[SBW089]dragonrise_reforge-1.4.1.01-hotfix1.jar",
+        "mods/ashvehicle-1.20.1-4.6-8.9.jar",
+        "mods/cupboard-1.20.1-4.0.jar",
+        "mods/cwb-forge-3.0.0+mc1.20.jar",
+        "mods/fcp-1.2.1.jar",
+        "mods/jei-1.20.1-forge-15.49.0.193.jar",
+        "mods/kotlinforforge-4.12.0-all.jar",
+        "mods/modernfix-forge-5.27.77+mc1.20.1.jar",
+        "mods/superbwarfare-0.8.9-final-mc1.20.1-6effe4385-all.jar"
       ],
-      "sizeBytes": 1115159
+      "sizeBytes": 312452607
     },
     "packId": "pack:cbbb86a5-06bf-44f4-acd5-71e543f61d90"
   },
