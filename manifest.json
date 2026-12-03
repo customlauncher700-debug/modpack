@@ -107,7 +107,14 @@
     }
   ],
   "lastModpackVersion": 26,
-  "bannedAccounts": [],
+  "bannedAccounts": [
+    {
+      "uuidHash": "82156b964411d1ed05db508f9b1c278eca066841e71ef6ca34a5ba4341d66bc8",
+      "scope": "full",
+      "reason": "러스코드 규칙 위반 밴 대상자",
+      "bannedAt": "2026-12-03T06:43:53.515575600+00:00"
+    }
+  ],
   "adminUuids": [
     "849bc19dff4b4322841a951727988b77",
     "5158c62bb67d4c34b6f3e7418963b533"
