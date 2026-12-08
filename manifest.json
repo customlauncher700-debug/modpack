@@ -7,20 +7,20 @@
     "displayName": "러노우 모드팩",
     "iconUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/icon.jpg",
     "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/modpack.zip",
-    "checksumSha256": "1540820ad6bd84e8f837b0387f52391cee8dd48e38adb4f87f726760be593fbd",
+    "checksumSha256": "e5110d00fef68cefce41aa581f8280e402a2ddf7ef87d574c04a3aba57eb00b4",
     "minecraftVersion": "1.20.1",
     "loader": "forge",
     "loaderVersion": "47.4.28",
     "recommendedRamMb": 6000,
-    "displayVersion": "26-25",
+    "displayVersion": "26-26",
     "patch": {
-      "base": "26-24",
+      "base": "26-25",
       "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/patch.zip",
-      "checksumSha256": "47ac003782d56ff47a20996eff767bb30157a5b3405c3449f322d8f7ddccf70d",
+      "checksumSha256": "6f5056ed72af402c1b4fcb517eb75663e40b89eebe840e9e26889a2ca2af9f63",
       "deleted": [
-        "mods/BAZrender-forge-0.2.15-forge1.20.1.jar"
+        "mods/BAZNickCustomForge-32.jar"
       ],
-      "sizeBytes": 13572890
+      "sizeBytes": 557261
     },
     "packId": "pack:cbbb86a5-06bf-44f4-acd5-71e543f61d90"
   },
