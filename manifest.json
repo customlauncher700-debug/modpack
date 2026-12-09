@@ -7,20 +7,20 @@
     "displayName": "러노우 모드팩",
     "iconUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/icon.jpg",
     "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/modpack.zip",
-    "checksumSha256": "2156682e1f6c8494813e9fb4ac98afab645e81568acfa63b0fb542cce8c29237",
+    "checksumSha256": "5d7a12d8bf4b6fcff982c1b38ae22b720fd4ffc7dbb2e7acd61a0ef64d9339b3",
     "minecraftVersion": "1.20.1",
     "loader": "forge",
     "loaderVersion": "47.4.28",
     "recommendedRamMb": 6000,
-    "displayVersion": "26-32",
+    "displayVersion": "26-33",
     "patch": {
-      "base": "26-31",
+      "base": "26-32",
       "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/patch.zip",
-      "checksumSha256": "cfca6bc608b51bfde1c3e8b6278d385132f15b0b8f9e251195c85458060dc280",
+      "checksumSha256": "01d2f31cae55917927583a6231982108d0a527122f7c88fceef7fd8054b33029",
       "deleted": [
-        "mods/BAZrescue-paddles-forge-1.20.1-1.3.0.jar"
+        "mods/BAZrescue-paddles-forge-1.20.1-1.3.1.jar"
       ],
-      "sizeBytes": 205157
+      "sizeBytes": 205193
     },
     "packId": "pack:cbbb86a5-06bf-44f4-acd5-71e543f61d90"
   },
