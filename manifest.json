@@ -7,22 +7,18 @@
     "displayName": "러노우 모드팩",
     "iconUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/icon.jpg",
     "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/modpack.zip",
-    "checksumSha256": "a07d0f7b6de7827e09ceeb3e06f3d9ee9409eebd52f7869698c15712431cd8d8",
+    "checksumSha256": "88fb9bac52a8d7ad8694d0beeaacb85048bf75d5aa206a09e398335d891dcb33",
     "minecraftVersion": "1.20.1",
     "loader": "forge",
     "loaderVersion": "47.4.28",
     "recommendedRamMb": 6000,
-    "displayVersion": "26-30",
+    "displayVersion": "26-31",
     "patch": {
-      "base": "26-29",
+      "base": "26-30",
       "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/patch.zip",
-      "checksumSha256": "93ef01b8eac6a65e2733fe8ee9cfb85de1fb5147618d2adf3d1dcb868a4e7c14",
-      "deleted": [
-        "mods/BAZNickCustomForge-33.jar",
-        "mods/BAZsuperb-horizons-0.1.9.jar",
-        "mods/BAZtankfx-forge-1.20.1-1.2.2.jar"
-      ],
-      "sizeBytes": 1541706
+      "checksumSha256": "f32362882ad4afa1b7b930095fcd6e297a1ab84c3ff18f935830daa9dc678e4a",
+      "deleted": [],
+      "sizeBytes": 199366
     },
     "packId": "pack:cbbb86a5-06bf-44f4-acd5-71e543f61d90"
   },
