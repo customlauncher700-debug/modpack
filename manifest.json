@@ -7,20 +7,21 @@
     "displayName": "러노우 모드팩",
     "iconUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/icon.jpg",
     "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/modpack.zip",
-    "checksumSha256": "a0302f23258476176052a3bf97aa7e41f509fb47af2a1cbf8e07296f521d7c52",
+    "checksumSha256": "bc70ce1865f639c5bd93d920c295484f63134137527c13fc13c32691d3d9b0e7",
     "minecraftVersion": "1.20.1",
     "loader": "forge",
     "loaderVersion": "47.4.28",
     "recommendedRamMb": 6000,
-    "displayVersion": "26-34",
+    "displayVersion": "26-35",
     "patch": {
-      "base": "26-33",
+      "base": "26-34",
       "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/patch.zip",
-      "checksumSha256": "a30305b8c879b5442ce180c4db974c0aa826f825a69d506abb5fd54c3d3e0de1",
+      "checksumSha256": "c5c2f3ee2a06e869b04908157b3e49e6c83ae5fa7eba5e3e669dde546a4e5401",
       "deleted": [
-        "mods/BAZNickCustomForge-37.jar"
+        "mods/BAZsteves_army-0.6.2-custom.jar",
+        "mods/mc-talkie-0.1.4+1.20.1.jar"
       ],
-      "sizeBytes": 564170
+      "sizeBytes": 3013440
     },
     "packId": "pack:cbbb86a5-06bf-44f4-acd5-71e543f61d90"
   },
