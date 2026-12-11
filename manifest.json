@@ -7,21 +7,21 @@
     "displayName": "러노우 모드팩",
     "iconUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/icon.jpg",
     "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/modpack.zip",
-    "checksumSha256": "bc70ce1865f639c5bd93d920c295484f63134137527c13fc13c32691d3d9b0e7",
+    "checksumSha256": "c0b03da92cc6a32837db2e80ef86e644bd31c12eb3c549ba3fae7f9db32ef65d",
     "minecraftVersion": "1.20.1",
     "loader": "forge",
     "loaderVersion": "47.4.28",
     "recommendedRamMb": 6000,
-    "displayVersion": "26-35",
+    "displayVersion": "26-36",
     "patch": {
-      "base": "26-34",
+      "base": "26-35",
       "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/patch.zip",
-      "checksumSha256": "c5c2f3ee2a06e869b04908157b3e49e6c83ae5fa7eba5e3e669dde546a4e5401",
+      "checksumSha256": "9c67111a3d5c7ed217431d579d469d59c5edee4ecbac4c750c426cfab820a297",
       "deleted": [
-        "mods/BAZsteves_army-0.6.2-custom.jar",
-        "mods/mc-talkie-0.1.4+1.20.1.jar"
+        "mods/BAZ-Minigame-13.jar",
+        "mods/BAZsteves_army-0.7.0.jar"
       ],
-      "sizeBytes": 3013440
+      "sizeBytes": 2803201
     },
     "packId": "pack:cbbb86a5-06bf-44f4-acd5-71e543f61d90"
   },
