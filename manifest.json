@@ -7,21 +7,18 @@
     "displayName": "러노우 모드팩",
     "iconUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/icon.jpg",
     "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/modpack.zip",
-    "checksumSha256": "c0b03da92cc6a32837db2e80ef86e644bd31c12eb3c549ba3fae7f9db32ef65d",
+    "checksumSha256": "0ccb58dccfb80b7ae9a8ea654d7e772d348ee7244c5af7bfb99c746274a68133",
     "minecraftVersion": "1.20.1",
     "loader": "forge",
     "loaderVersion": "47.4.28",
     "recommendedRamMb": 6000,
-    "displayVersion": "26-36",
+    "displayVersion": "26-37",
     "patch": {
-      "base": "26-35",
+      "base": "26-36",
       "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/patch.zip",
-      "checksumSha256": "9c67111a3d5c7ed217431d579d469d59c5edee4ecbac4c750c426cfab820a297",
-      "deleted": [
-        "mods/BAZ-Minigame-13.jar",
-        "mods/BAZsteves_army-0.7.0.jar"
-      ],
-      "sizeBytes": 2803201
+      "checksumSha256": "45aaec0f00c1a624d08d0e4d6858d7e77e1064931a0281a82aa2b115cdd27ce4",
+      "deleted": [],
+      "sizeBytes": 331344
     },
     "packId": "pack:cbbb86a5-06bf-44f4-acd5-71e543f61d90"
   },
