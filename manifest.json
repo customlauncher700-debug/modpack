@@ -7,18 +7,20 @@
     "displayName": "러노우 모드팩",
     "iconUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/icon.jpg",
     "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/modpack.zip",
-    "checksumSha256": "efc703b333bbe37fa15b0f616b48b072bba7018ce4e71c965ea2fb8e93fb38fc",
+    "checksumSha256": "6609f00ba9a8cfd5d92f5ffbcb1e54fbc0b7a1242018fa495012bc5905ba6e0a",
     "minecraftVersion": "1.20.1",
     "loader": "forge",
     "loaderVersion": "47.4.28",
     "recommendedRamMb": 6000,
-    "displayVersion": "26-38",
+    "displayVersion": "26-39",
     "patch": {
-      "base": "26-37",
+      "base": "26-38",
       "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/patch.zip",
-      "checksumSha256": "bcba38db599b9200b3244f3d8560563af56ac81195a3f92255354b19a8d38317",
-      "deleted": [],
-      "sizeBytes": 57797
+      "checksumSha256": "555316423b8478ef996fc89498e4827d6d2fbaa488746cb77391e6eb3aed8971",
+      "deleted": [
+        "mods/BAZmannequin-forge-1.20.1-1.0.0.jar"
+      ],
+      "sizeBytes": 88326
     },
     "packId": "pack:cbbb86a5-06bf-44f4-acd5-71e543f61d90"
   },
