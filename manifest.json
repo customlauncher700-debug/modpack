@@ -7,18 +7,20 @@
     "displayName": "러노우 모드팩",
     "iconUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/icon.jpg",
     "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/modpack.zip",
-    "checksumSha256": "19766b031e41f819372160d71be7c8e0d15d905d8a06bf94fc5db6b454033060",
+    "checksumSha256": "d72b31b88c87da237ee1f731b7daf6616dc33d09ae51b7197439a9927a29f5a4",
     "minecraftVersion": "1.20.1",
     "loader": "forge",
     "loaderVersion": "47.4.28",
     "recommendedRamMb": 6000,
-    "displayVersion": "26-41",
+    "displayVersion": "26-42",
     "patch": {
-      "base": "26-40",
+      "base": "26-41",
       "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/patch.zip",
-      "checksumSha256": "186b1914222af128671c28bb9fc5c91197b302398ceef2fa49f17ffa66b229f7",
-      "deleted": [],
-      "sizeBytes": 561603
+      "checksumSha256": "1904592333a9a31aae10e38fa65d4cec29620e7fb98b2a49f3f8f4cb150be165",
+      "deleted": [
+        "mods/BAZNickCustomForge-40.jar"
+      ],
+      "sizeBytes": 607195
     },
     "packId": "pack:cbbb86a5-06bf-44f4-acd5-71e543f61d90"
   },
