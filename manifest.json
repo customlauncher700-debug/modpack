@@ -7,20 +7,18 @@
     "displayName": "러노우 모드팩",
     "iconUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/icon.jpg",
     "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/modpack.zip",
-    "checksumSha256": "f9f1d99b7607857e77c88c1f5ceeb071aba4aca51b2eaa7784119b2085eba92c",
+    "checksumSha256": "19766b031e41f819372160d71be7c8e0d15d905d8a06bf94fc5db6b454033060",
     "minecraftVersion": "1.20.1",
     "loader": "forge",
     "loaderVersion": "47.4.28",
     "recommendedRamMb": 6000,
-    "displayVersion": "26-40",
+    "displayVersion": "26-41",
     "patch": {
-      "base": "26-39",
+      "base": "26-40",
       "downloadUrl": "https://github.com/customlauncher700-debug/modpack/releases/download/modpack-v26/patch.zip",
-      "checksumSha256": "e5eb557282f8d8d596b0ad3fe1b968162ce22665049326258bc996311837925c",
-      "deleted": [
-        "mods/BAZdeath-1.0.0.jar"
-      ],
-      "sizeBytes": 41316
+      "checksumSha256": "186b1914222af128671c28bb9fc5c91197b302398ceef2fa49f17ffa66b229f7",
+      "deleted": [],
+      "sizeBytes": 561603
     },
     "packId": "pack:cbbb86a5-06bf-44f4-acd5-71e543f61d90"
   },
