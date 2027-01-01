@@ -2,10 +2,10 @@
   "notes": "",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcWxMeW0xUmN6RkdTWmZwUDB3VjcyYlZvU3J3eFNsbmtxREl4WU5rR1RIVGJ1Q2NoRVZZVlRUeFcrRWYzQ3pOcTRkamNINHp3cy9JMnZ0VjFQQWoxcnVFTG9reWRMWmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM5MDA0CWZpbGU665+s64W47JqwIOufsOyymF8xLjg3LjBfeDY0LXNldHVwLmV4ZQpwUWRzWUdxelZHcmpFOS84L0hJM3NQVXRrSFVVNzFOSXUvNFNxYkZ1bmJ5UXI3eHZTaEZtZ2xqeERScXZOQzluNEZqWkdUUjFrTWxBdmQxSHl2cnhBUT09Cg==",
-      "url": "https://github.com/customlauncher700-debug/modpack/releases/download/launcher-v1.87.0/launcher_1.87.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcWxMeW0xUmN6RkJ6YjJ6eEQrTGFPNGtmTFl6bkpxSTM1UnVVR3lDa3pyZlBndStTL3l2OUkyeWo2Qk9aelMvd0lOZmJvcVhXN2ROUGR6eWZHeWpTZjErZU5CeTZ1VFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE5OTU4CWZpbGU665+s64W47JqwIOufsOyymF8xLjg4LjBfeDY0LXNldHVwLmV4ZQpLUy9XRzVoRmdRU096ZzVRQkdZMWI3cXkrZk5mQStJZjhyREExN0o5cWx6UUdGSldpYmh3NytUY0c2TEZPSW5qSE5DaDNQVWRSNll6bmx0cTAzWDhDdz09Cg==",
+      "url": "https://github.com/customlauncher700-debug/modpack/releases/download/launcher-v1.88.0/launcher_1.88.0_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-01T15:35:34.051159200+00:00",
-  "version": "1.87.0"
+  "pub_date": "2027-01-01T16:15:33.137976800+00:00",
+  "version": "1.88.0"
 }
